@@ -149,9 +149,9 @@ Dataset Columns:
 
 ## 👨‍💻 Author
 
-**Manish Rai**
+**Anish Yadav**
 
-M.Tech (Artificial Intelligence), Delhi Technological University
+B.Tech CSE
 
-GitHub: https://github.com/rai8896
+
 
